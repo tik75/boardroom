@@ -24,3 +24,11 @@
 - Camera-based board recognition and move analysis are future modules, not initial scope.
 - First milestone: installable landscape prototype, then tested Backgammon rules and local play.
 - Keep the codebase simple; extract packages only when justified.
+
+## Web platform (confirmed)
+- Android and desktop web browsers are first-class targets from the outset.
+- Share pure Dart rules, AI, rendering and application logic across platforms.
+- Responsive desktop layouts with mouse and keyboard input; touch remains supported. Android landscape orientation must not impose a browser orientation lock.
+- Avoid unconditional dart:io imports and Android-only dependencies in shared code; isolate platform-specific storage and services.
+- Online games must support cross-platform opponents. Evaluate PWA installation and offline caching separately.
+- Include Android APK and Flutter web builds in development verification. Browser runtime testing is required before web release.
