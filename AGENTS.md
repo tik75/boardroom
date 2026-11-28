@@ -9,6 +9,6 @@
 - Run formatting, static analysis and relevant tests before proposing changes.
 - Keep changes small; do not push directly to main or publish without approval.
 - Never commit credentials, private data or signing keys.
-- Preserve offline functionality, accessibility, privacy and the free core feature set.
+- Preserve offline functionality, basic usability, privacy and the free core feature set.
 - Do not implement custom cryptography. Use reviewed protocols and libraries.
 - Record significant architectural decisions in docs/.
